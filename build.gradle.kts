@@ -15,7 +15,7 @@ dependencies {
   testImplementation(libs.json)
 }
 
-val releaseScriptTests by tasks.registering(Exec::class) {
+val releaseScriptTests = tasks.register<Exec>("releaseScriptTests") {
   commandLine("python3", "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py")
 }
 
