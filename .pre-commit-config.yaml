@@ -6,6 +6,6 @@ repos:
     hooks:
       - id: gitleaks
   - repo: https://github.com/JakobMelchard/.github
-    rev: hooks-v2.1.0
+    rev: hooks-v2.2.0
     hooks:
       - id: conventional-commit
