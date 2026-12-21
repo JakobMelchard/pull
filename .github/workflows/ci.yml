@@ -11,11 +11,11 @@ on:
 jobs:
   # One call for pull keeps the required check names (ci / ci, ci / pr-title). The source owns the Gradle build and SDK.
   ci:
-    uses: JakobMelchard/.github/.github/workflows/android.yml@df18859960a81d988ca3c7498bdd6a2dc976fec9 # v2.6.0
+    uses: JakobMelchard/.github/.github/workflows/android.yml@188235c5e314da5ed809fa1fd452100c894fdfb6 # v2.8.9
     with:
       gradle-tasks: >-
         check testDebugUnitTest lintDebug assembleDebug
       artifact-path: build/outputs/apk/debug/*.apk
 
   hooks:
-    uses: JakobMelchard/.github/.github/workflows/hooks.yml@df18859960a81d988ca3c7498bdd6a2dc976fec9 # v2.6.0
+    uses: JakobMelchard/.github/.github/workflows/hooks.yml@188235c5e314da5ed809fa1fd452100c894fdfb6 # v2.8.9
