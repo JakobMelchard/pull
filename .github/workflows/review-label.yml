@@ -9,7 +9,7 @@ permissions: {}
 
 jobs:
   review-label:
-    uses: JakobMelchard/.github/.github/workflows/review-label.yml@df18859960a81d988ca3c7498bdd6a2dc976fec9 # v2.6.0
+    uses: JakobMelchard/.github/.github/workflows/review-label.yml@188235c5e314da5ed809fa1fd452100c894fdfb6 # v2.8.9
     permissions:
       contents: read
       id-token: write
